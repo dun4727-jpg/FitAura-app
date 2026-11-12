@@ -1,0 +1,12 @@
+{
+  "routes": [
+    { "path": "/", "title": "Dashboard" },
+    { "path": "/progress", "title": "Progress" },
+    { "path": "/library", "title": "Exercise Library" },
+    { "path": "/library/:exerciseId", "title": "Exercise" },
+    { "path": "/planner", "title": "Workout Planner" },
+    { "path": "/profile", "title": "Profile" },
+    { "path": "/workout/:planId", "title": "Active Workout" },
+    { "path": "/complete/:sessionId", "title": "Workout Complete" }
+  ]
+}

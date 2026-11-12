@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --ink: #0a0a0b;
+    --lime: #d8ff3e;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-coal font-sans text-chalk antialiased;
+    background-image: radial-gradient(120% 60% at 50% 0%, #16161a 0%, #060607 60%);
+    overscroll-behavior-y: none;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+    letter-spacing: -0.02em;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: var(--lime);
+    color: #0a0a0b;
+  }
+}
+
+@layer utilities {
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: 'tnum' 1;
+  }
+  .label {
+    @apply text-[10px] font-semibold uppercase tracking-[0.16em];
+  }
+  .fade-mask-r {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 42%);
+    mask-image: linear-gradient(to right, transparent 0%, black 42%);
+  }
+  .press {
+    transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), opacity 0.18s ease;
+  }
+  .press:active {
+    transform: scale(0.97);
+  }
+  .safe-b {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+}
+
+@layer components {
+  .card-surface {
+    @apply rounded-card border border-white/[0.06] bg-surface shadow-card;
+  }
+  .chip {
+    @apply shrink-0 rounded-pill border border-white/10 bg-white/[0.04] px-4 py-2 text-[12px] font-medium text-white/60 transition-all duration-200;
+  }
+  .chip-active {
+    @apply border-transparent bg-white text-ink;
+  }
+  .field {
+    @apply w-full rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 font-display text-[15px] text-chalk outline-none transition-colors placeholder:text-white/30 focus:border-lime/60;
+  }
+  .field-label {
+    @apply label mb-2 block text-white/40;
+  }
+}
+
+/* Reduced motion respects the athlete's device preference. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
