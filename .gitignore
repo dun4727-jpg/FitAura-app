@@ -8,3 +8,4 @@ dist-ssr
 !.env.example
 .vite
 npm-debug.log*
+*.apk
