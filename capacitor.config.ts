@@ -2,7 +2,7 @@ import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
   appId: 'com.pulsefit.app',
-  appName: 'PulseFit',
+  appName: 'FitAura',
   webDir: 'dist',
   bundledWebRuntime: false,
   android: {

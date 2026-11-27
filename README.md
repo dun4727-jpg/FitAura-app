@@ -1,4 +1,4 @@
-# PulseFit
+# FitAura
 
 A premium, mobile-first workout planner: a dark training cockpit with a lime progress slab,
 category-coded workout cards, a live session timer, a weekly programme, a 34-movement exercise

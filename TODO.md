@@ -1,4 +1,4 @@
-# PulseFit — Delivery TODO
+# FitAura — Delivery TODO
 
 ## A. Foundation and design system
 - [x] Plan written (`plan.md`) with stack, state model, structure, design language, asset plan.

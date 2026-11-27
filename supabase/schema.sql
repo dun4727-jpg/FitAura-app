@@ -1,4 +1,4 @@
--- PulseFit schema — run this in the Supabase SQL editor, then supply
+-- FitAura schema — run this in the Supabase SQL editor, then supply
 -- VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY. The app switches to Postgres
 -- automatically (see src/lib/repository.ts) with no component changes.
 

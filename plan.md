@@ -1,4 +1,4 @@
-# PulseFit — Premium Fitness Workout Planner
+# FitAura — Premium Fitness Workout Planner
 
 ## 0. Scope check
 
@@ -150,7 +150,7 @@ structured, loud where it matters, and honest about the work. *Disciplined, char
 **Brand Voice** — Direct, second person, verbs first; no motivational poster language. Example lines:
 "Four sets left. Own the last one." / "Your week is 3 sessions from complete."
 
-**Wordmark & Logo** — `PULSEFIT` set in Outfit 700 with the P's counter cut by a lime progress arc; the
+**Wordmark & Logo** — `FITAURA` set in Outfit 700 with the P's counter cut by a lime progress arc; the
 standalone mark is that arc-in-a-square, used as favicon and in the nav's home state.
 
 **Signature Brand Color** — Pulse Lime `#D8FF3E`.

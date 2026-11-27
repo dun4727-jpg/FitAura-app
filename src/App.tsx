@@ -27,7 +27,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-coal">
       <div className="pointer-events-none fixed left-12 top-12 hidden xl:block">
-        <p className="font-display text-[11px] font-semibold tracking-[0.42em] text-white/25">PULSEFIT</p>
+        <img src="/images/fitaura-logo.png" alt="FitAura" className="h-auto w-32 object-contain" />
         <span className="mt-3 block h-px w-10 bg-lime/40" />
         <p className="mt-3 text-[9.5px] uppercase tracking-[0.22em] text-white/15">
           Train with

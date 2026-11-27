@@ -359,7 +359,7 @@ export function Profile() {
         </section>
 
         <p className="mt-8 text-center text-[10.5px] leading-relaxed text-white/20">
-          PulseFit · built as a working product prototype.
+          FitAura · built as a working product prototype.
           <br />
           Data lives in this browser until Supabase keys are supplied.
         </p>
